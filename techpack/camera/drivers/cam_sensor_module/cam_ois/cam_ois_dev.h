@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: GPL-2.0-only */
 /*
- * Copyright (c) 2017-2019, The Linux Foundation. All rights reserved.
+ * Copyright (c) 2017-2020, The Linux Foundation. All rights reserved.
  */
 #ifndef _CAM_OIS_DEV_H_
 #define _CAM_OIS_DEV_H_
@@ -215,6 +215,7 @@ struct cam_ois_ctrl_t {
         enum cam_ois_download_fw_state ois_download_fw_done;
         enum cam_ois_close_state ois_fd_have_close_state;
         int  cam_ois_download_fw_in_advance;
+	uint32_t open_cnt;
 };
 
 #endif /*_CAM_OIS_DEV_H_ */
